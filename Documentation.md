@@ -2,27 +2,26 @@ Welcome to the online documentation of the ExtremeXP framework, developed within
 
 Here is a list of already developed components:
 **ExtremeXP Portal**
-
-    Description: Single access point for the different core services of the ExtremeXP framework.
-    Link: http://146.124.106.171:8000
-    Credentials: register a new user via the Register tab, then login via the Login tab
+*  Description: Single access point for the different core services of the ExtremeXP framework.
+* Link: http://146.124.106.171:8000
+* Credentials: register a new user via the Register tab, then login via the Login tab
 
 **DSL Editor**
 
-    Description: Online textual editor for creating experiment specifications in the Domain-Specific Language (DSL) of ExtremeXP.
-    Access: http://146.124.106.171
-    Credentials: check with Eleni Zarogianni and Giorgos Papathanail to provide you with credentials.
+* Description: Online textual editor for creating experiment specifications in the Domain-Specific Language (DSL) of ExtremeXP.
+* Access: http://146.124.106.171
+* Credentials: check with Eleni Zarogianni and Giorgos Papathanail to provide you with credentials.
 
 **Data abstraction layer**
 
-Description: The data abstraction layer API stores, retrieves, and queries ExtremeXP workflows. The API endpoints are designed for use by the ExtremeXP engine and visualization modules. To access the API, include an access token in the request header as a key-value pair:
+* Description: The data abstraction layer API stores, retrieves, and queries ExtremeXP workflows. The API endpoints are designed for use by the ExtremeXP engine and visualization modules. To access the API, include an access token in the request header as a key-value pair:
 
-   "access-token": "<YOUR API ACCESS TOKEN>"
+  *  "access-token": "<YOUR API ACCESS TOKEN>"
 
 The base URL for all API requests is: http://146.124.106.171:8445/api  
 
 For complete API documentation and detailed usage instructions, visit https://documenter.getpostman.com/view/37096355/2sA3sAio7d
 
-_Access: Once the credential is received, visit this page: https://expvis.smartarch.cz/login, and then go to Account / API / Generate access-token to have the access-token._
+* _Access: Once the credential is received, visit this page: https://expvis.smartarch.cz/login, and then go to Account / API / Generate access-token to have the access-token._
 
-Credentials: to receive a username and password, contact Milad Abdullah (CUNI) at [milad.abdullah@matfyz.cuni.cz](mailto:milad.abdullah@matfyz.cuni.cz)
+* Credentials: to receive a username and password, contact Milad Abdullah (CUNI) at [milad.abdullah@matfyz.cuni.cz](mailto:milad.abdullah@matfyz.cuni.cz)
