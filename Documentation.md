@@ -1,6 +1,7 @@
 Welcome to the online documentation of the ExtremeXP framework, developed within the [ExtremeXP EU project](http://extremexp.eu/).
 
 Here is a list of already developed components:
+
 **ExtremeXP Portal**
 *  Description: Single access point for the different core services of the ExtremeXP framework.
 * Link: http://146.124.106.171:8000
