@@ -10,7 +10,7 @@ Here is a list of already developed components:
 
 * Description: Online textual editor for creating experiment specifications in the Domain-Specific Language (DSL) of ExtremeXP.
 * Access: http://146.124.106.171
-* Credentials: check with Eleni Zarogianni and Giorgos Papathanail to provide you with credentials.
+* Credentials: check with Eleni Zarogianni (ezarog@intracom-telecom.com) and Giorgos Papathanail (gpapathan@intracom-telecom.com) to provide you with credentials.
 
 **Data abstraction layer**
 
