@@ -4,13 +4,13 @@ Here is a list of already developed components:
 
 **ExtremeXP Portal**
 *  Description: Single access point for the different core services of the ExtremeXP framework.
-* Link: http://146.124.106.171:8000
+* Link: https://portal.extremexp-icom.intracom-telecom.com/
 * Credentials: register a new user via the Register tab, then login via the Login tab
 
 **DSL Editor**
 
 * Description: Online textual editor for creating experiment specifications in the Domain-Specific Language (DSL) of ExtremeXP.
-* Access: http://146.124.106.171
+* Access: https://ide.extremexp-icom.intracom-telecom.com/ 
 * Credentials: check with Eleni Zarogianni (ezarog@intracom-telecom.com) and Giorgos Papathanail (gpapathan@intracom-telecom.com) to provide you with credentials.
 
 **Data abstraction layer**
@@ -21,7 +21,7 @@ Here is a list of already developed components:
 
 The base URL for all API requests is: http://146.124.106.171:8445/api  
 
-For complete API documentation and detailed usage instructions, visit https://documenter.getpostman.com/view/37096355/2sA3sAio7d
+For complete API documentation and detailed usage instructions, visit https://extremexp-horizon.github.io/extremexp-dal/
 
 * _Access: Once the credential is received, visit this page: https://expvis.smartarch.cz/login, and then go to Account / API / Generate access-token to have the access-token._
 
